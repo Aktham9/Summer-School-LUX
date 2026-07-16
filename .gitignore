@@ -1,0 +1,7 @@
+# Generated data files - do not push to GitHub
+SummerSchool/transactions.csv
+SummerSchool/transactions.parquet
+SummerSchool/pipeline.prof
+SummerSchool/logs/
+*.out
+*.err
